@@ -1,0 +1,13 @@
+========================================
+   POTVRDA O PRIJAVI ZA AO 2026
+========================================
+Ime: miki
+Prezime: miki
+JMBG: 1234567891011
+E-mail: miljan@miljan.com
+Datum volontiranja: 2026-02-04
+Smena: popodnevna
+Pozicija: informacije
+Datum prijave: 2026-02-02T23:45:59.333649300
+Datum izdavanja potvrde: 2026-02-02T23:45:59.342660
+========================================
